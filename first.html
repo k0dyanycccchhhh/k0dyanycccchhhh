@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>C++ Факты — Николай Смирнов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f2f5f9;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e4e;
+            padding: 24px;
+        }
+
+        header, main section, .fact, footer {
+            background: white;
+            border-radius: 20px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            background: white;
+            text-align: center;
+            border-bottom: 2px solid #dce5f0;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #3b6e9e;
+            letter-spacing: -0.3px;
+            margin-bottom: 16px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        nav a {
+            color: #4a6f8f;
+            text-decoration: none;
+            padding: 8px 18px;
+            background: #f0f4fa;
+            border-radius: 40px;
+            font-weight: 450;
+            transition: all 0.2s;
+        }
+
+        nav a:hover {
+            background: #e3edf6;
+            color: #2c5a7a;
+            transform: translateY(-1px);
+        }
+
+        nav a.active {
+            background: #dbeaf3;
+            color: #2c5a7a;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 500;
+            color: #3b6e9e;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2eaf1;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #3b6e9e;
+            margin-bottom: 10px;
+        }
+
+        .facts-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .fact {
+            background: white;
+            margin-bottom: 0;
+            transition: all 0.2s;
+            border-left: 3px solid #bdd4e8;
+        }
+
+        .fact:hover {
+            transform: translateX(5px);
+            border-left-color: #7aa9c9;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .fact-number {
+            font-size: 0.8rem;
+            color: #8ba9c2;
+            margin-bottom: 6px;
+            letter-spacing: 1px;
+        }
+
+        .fact p {
+            color: #4a5f72;
+            margin-top: 8px;
+        }
+
+        .student-info {
+            background: #eef2f7;
+            border-radius: 16px;
+            padding: 16px;
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid #dce5ef;
+        }
+
+        .student-info p {
+            margin: 5px 0;
+        }
+
+        footer {
+            background: white;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #7a95ae;
+            margin-top: 32px;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+        }
+
+        ::selection {
+            background: #cbdde9;
+            color: #2c4a6e;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>cpp.facts</h1>
+        <nav>
+            <a href="index.html" class="active">главная</a>
+            <a href="gallery.html">галерея</a>
+            <a href="contacts.html">контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>о языке c++</h2>
+            <p style="margin-bottom: 20px;">Мой первый сайт про C++. Здесь я собираю факты, которые показались мне интересными. Никакой воды только то, что запомнил сам.</p>
+
+            <div class="student-info">
+                <p><strong>Студент:</strong> Николай Смирнов</p>
+                <p><strong>Группа:</strong> 1ИП-2-25</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>факты, которые меня зацепили</h2>
+            <div class="facts-grid">
+                <div class="fact">
+                    <div class="fact-number">01</div>
+                    <h3>название оператор инкремента</h3>
+                    <p>Символ "++" взят из языка C. Как будто C улучшили, добавили новых возможностей. Просто и остроумно.</p>
+                </div>
+                <div class="fact">
+                    <div class="fact-number">02</div>
+                    <h3>Бьёрн Страуструп</h3>
+                    <p>Один человек создал язык, который до сих пор в топе. Начал в 1979 году, просто хотел удобнее работать с системными задачами.</p>
+                </div>
+                <div class="fact">
+                    <div class="fact-number">03</div>
+                    <h3>везде, где важна скорость</h3>
+                    <p>Игры, браузеры, операционные системы, фотошоп, даже марсоходы всё это C++. Потому что быстро и надёжно.</p>
+                </div>
+                <div class="fact">
+                    <div class="fact-number">04</div>
+                    <h3>новый стандарт каждые 3 года</h3>
+                    <p>C++11, C++14, C++17, C++20, C++23... Язык не стареет, его просто обновляют.</p>
+                </div>
+                <div class="fact">
+                    <div class="fact-number">05</div>
+                    <h3>можно писать в любом стиле</h3>
+                    <p>Процедурный, ООП, обобщённое, функциональное как хочешь, так и пиши. Не любит только хаоса.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>николай смирнов · группа 1ип-2-25 · 2026 · первый сайт о c++</p>
+    </footer>
+
+</body>
+</html>
